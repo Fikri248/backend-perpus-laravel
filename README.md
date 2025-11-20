@@ -197,5 +197,5 @@ Proyek ini mengimplementasikan arsitektur REST API dengan pola sebagai berikut:
 Proyek ini dikembangkan untuk keperluan akademik UTS Integrasi Aplikasi Enterprise.
 
 **Developer:**
-- Mohamad Fikri Isfahani
+- Mohamad Fikri Isfahani (1204230031)
 
